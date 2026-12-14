@@ -138,7 +138,7 @@ function shortText(string $text, int $limit = 160): string {
         <div class="container header-inner">
             <div>
                 <h1>PHP Bookstore</h1>
-                <p>Đề 02 - Câu 1 (CI/CD GitHub Actions → InfinityFree) XIN CHÀO | Bùi Trung Tính - PH52302017</p>
+                <p>Đề 02 - Câu 1 (CI/CD GitHub Actions → InfinityFree) XIN CHÀO | Bùi Trung Tính - DH52302017</p>
             </div>
             <div class="cart-badge">
                 Giỏ hàng: <strong><?= $cartCount ?></strong> sản phẩm (<?= formatVnd($cartTotal) ?>)
